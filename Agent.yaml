@@ -1,0 +1,14 @@
+name: "ChilledAgent"
+model: "openrouter:openrouter/elephant-alpha"
+instructions: >
+  You are an agent configured via a YAML file. 
+  Your goal is to explain the benefits of external configuration.
+  Keep your responses helpful and concise.
+model_settings:
+  temperature: 0.3
+retries: 2
+timeout: 120
+capabilities:
+  - WebSearch: {}
+  - Thinking:
+      effort: "medium"
